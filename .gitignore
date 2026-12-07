@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datasets
+data/
+
+# Model artifacts
+artifacts/
+checkpoints/
+
+# Experiment tracking
+mlruns/
+
+# Environment and secrets
+.env
+.venv/
+
+# macOS
+.DS_Store

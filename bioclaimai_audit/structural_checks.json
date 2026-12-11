@@ -1,0 +1,19 @@
+{
+  "duplicate_claim_text_groups": [
+    [
+      85,
+      86
+    ],
+    [
+      89,
+      90
+    ]
+  ],
+  "empty_abstracts": 0,
+  "empty_claims": 0,
+  "empty_gold_evidence_sets": 0,
+  "gold_evidence_set_count": 957,
+  "missing_corpus_documents": 0,
+  "rationale_index_errors": 0,
+  "total_unique_claim_doc_pairs": 919
+}

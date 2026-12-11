@@ -1,0 +1,69 @@
+{
+  "adjudication_actions": {
+    "exclude": 12,
+    "flag": 231,
+    "label": 53,
+    "rationale": 39,
+    "retain": 232
+  },
+  "blind_judgments_recorded": 906,
+  "blind_reviewed": 894,
+  "blind_reviewed_claims": 785,
+  "confusion_matrix_gold_then_blind": {
+    "CONTRADICT": {
+      "CONTRADICT": 143,
+      "NEI": 32,
+      "SUPPORT": 4,
+      "UNCERTAIN": 11
+    },
+    "NEI": {
+      "CONTRADICT": 25,
+      "NEI": 296,
+      "SUPPORT": 24,
+      "UNCERTAIN": 8
+    },
+    "SUPPORT": {
+      "CONTRADICT": 4,
+      "NEI": 36,
+      "SUPPORT": 285,
+      "UNCERTAIN": 26
+    }
+  },
+  "exclusion_records": 18,
+  "flag_followup_dispositions": {
+    "confirmed_claim_text_defect": 5,
+    "label": 5,
+    "retain": 5,
+    "unresolved": 226
+  },
+  "flags_revisited": 241,
+  "input_sha256": {
+    "claims_train.jsonl": "f4c8fa82d8bd0653a9cc8d61a6ea48c25eacea64e90af5dbf390ebb1b74372f0",
+    "corpus.jsonl": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62",
+    "train_corrections.json": "f4b1a65a99c70da33b4ce9a38567abdd0e540cebdbe5bb1eeae428f1b703286e"
+  },
+  "next_blind_batch": null,
+  "nonblind_rechecked": 13,
+  "prior_sample_pairs": 25,
+  "proposed_corrections": 92,
+  "reviewed_pairs_outside_prior_sample": 869,
+  "scheme": "bioclaimai-audit-2026-12-11-v1",
+  "scope": {
+    "corpus_documents": 5183,
+    "fresh_blind_eligible": 906,
+    "pairs_by_gold_label": {
+      "CONTRADICT": 194,
+      "NEI": 355,
+      "SUPPORT": 370
+    },
+    "prior_reviews": 13,
+    "total_pairs": 919,
+    "training_claims": 809
+  },
+  "statuses": {
+    "adjudicated": 555,
+    "assessment_withheld": 12,
+    "concordant": 339,
+    "prior_review": 13
+  }
+}

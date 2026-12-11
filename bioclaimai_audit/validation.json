@@ -1,0 +1,20 @@
+{
+  "batches": 46,
+  "continuation_assessed": 318,
+  "continuation_withheld": 8,
+  "deterministic_export_and_report_reproduction": true,
+  "input_hashes_match_checkpoint": true,
+  "open_flags": 231,
+  "original_batch_state_preserved": true,
+  "original_gold_preserved": true,
+  "pairs": 919,
+  "pending_adjudication": 0,
+  "pending_blind": 0,
+  "prior_sample_matches": 25,
+  "proposal_rows": 92,
+  "semantically_assessed": 907,
+  "structural_records": 31,
+  "training_claims": 809,
+  "validation": "passed",
+  "withheld": 12
+}

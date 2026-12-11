@@ -1,0 +1,247 @@
+{
+  "source_file": "Pasted text(3).txt",
+  "source_library_id": "libfile_fd1739e4d0c481918f61fd31d7759070",
+  "pairs": [
+    {
+      "claim_id": 955,
+      "doc_id": 30507607,
+      "source_line": 2,
+      "initial_disposition": "retain_original_label",
+      "claude_disposition": "accepted_original"
+    },
+    {
+      "claim_id": 184,
+      "doc_id": 12827098,
+      "source_line": 21,
+      "initial_disposition": "recommend_exclusion",
+      "claude_disposition": "borderline_and_alternative_rationale",
+      "claude_index_sets": [
+        [
+          1
+        ],
+        [
+          5
+        ]
+      ],
+      "comparison_note": "The suggested alternatives describe steady-state self-maintenance. They do not justify the universal claim."
+    },
+    {
+      "claim_id": 1023,
+      "doc_id": 16927286,
+      "source_line": 39,
+      "initial_disposition": "retain_original_label",
+      "claude_disposition": "accepted_original"
+    },
+    {
+      "claim_id": 780,
+      "doc_id": 8246922,
+      "source_line": 56,
+      "initial_disposition": "recommend_exclusion",
+      "claude_disposition": "clipped_title",
+      "comparison_note": "The metadata is clipped. The ligand deficiency result can be read, with the receptor arm still unresolved."
+    },
+    {
+      "claim_id": 243,
+      "doc_id": 8148122,
+      "source_line": 82,
+      "initial_disposition": "retain_original_label",
+      "claude_disposition": "accepted_original"
+    },
+    {
+      "claim_id": 1334,
+      "doc_id": 13940200,
+      "source_line": 104,
+      "initial_disposition": "propose_NEI",
+      "claude_disposition": "likely_missing_Treg_development_evidence",
+      "comparison_note": "The associated gene region and soluble biomarker do not measure Treg development."
+    },
+    {
+      "claim_id": 71,
+      "doc_id": 1127562,
+      "source_line": 120,
+      "initial_disposition": "recommend_exclusion",
+      "claude_disposition": "borderline",
+      "comparison_note": "An engineered clearance phenotype does not by itself settle the strict wording about viable cells."
+    },
+    {
+      "claim_id": 246,
+      "doc_id": 3430789,
+      "source_line": 140,
+      "initial_disposition": "propose_NEI",
+      "claude_disposition": "borderline",
+      "comparison_note": "The stated clinical benefit scope exceeds the reported kidney-injury outcome."
+    },
+    {
+      "claim_id": 614,
+      "doc_id": 9638032,
+      "source_line": 161,
+      "initial_disposition": "retain_original_label",
+      "claude_disposition": "accepted_original",
+      "comparison_note": "The broad decision agrees. The continuation suggests joining the mutation-specific result [3] and rescue result [4]."
+    },
+    {
+      "claim_id": 1158,
+      "doc_id": 12584053,
+      "source_line": 180,
+      "initial_disposition": "retain_original_label",
+      "claude_disposition": "accepted_original"
+    },
+    {
+      "claim_id": 331,
+      "doc_id": 9505448,
+      "source_line": 215,
+      "initial_disposition": "recommend_exclusion",
+      "claude_disposition": "contradictory_claim",
+      "claude_index_sets": [
+        [
+          6
+        ]
+      ],
+      "comparison_note": "One clause can be addressed by the source, while the complete two-clause claim is incoherent."
+    },
+    {
+      "claim_id": 1004,
+      "doc_id": 301838,
+      "source_line": 238,
+      "initial_disposition": "retain_original_label",
+      "claude_disposition": "accepted_original"
+    },
+    {
+      "claim_id": 563,
+      "doc_id": 2867345,
+      "source_line": 254,
+      "initial_disposition": "retain_original_label",
+      "claude_disposition": "accepted_original",
+      "comparison_note": "The checkpoint flags disease scope despite earlier retention: coronary outcomes do not cover all cardiovascular disease."
+    },
+    {
+      "claim_id": 1065,
+      "doc_id": 20418809,
+      "source_line": 282,
+      "initial_disposition": "retain_original_label",
+      "claude_disposition": "accepted_original"
+    },
+    {
+      "claim_id": 855,
+      "doc_id": 8190282,
+      "source_line": 299,
+      "initial_disposition": "propose_NEI",
+      "claude_disposition": "endpoint_mismatch",
+      "claude_index_sets": [
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          12
+        ]
+      ],
+      "comparison_note": "The original alternatives address treatment effects after failure, without addressing prediction of onset."
+    },
+    {
+      "claim_id": 1295,
+      "doc_id": 21239672,
+      "source_line": 331,
+      "initial_disposition": "propose_NEI",
+      "claude_disposition": "borderline",
+      "comparison_note": "Macrolide-class estimates do not isolate erythromycin."
+    },
+    {
+      "claim_id": 119,
+      "doc_id": 14606752,
+      "source_line": 361,
+      "initial_disposition": "retain_original_label",
+      "prior_rationale_review": true,
+      "claude_disposition": "accepted_original",
+      "comparison_note": "The prior ChatGPT rationale review identified [8]. It directly addresses migraine intensity, unlike [6] on frequency and [10] on prevention."
+    },
+    {
+      "claim_id": 138,
+      "doc_id": 26016929,
+      "source_line": 390,
+      "initial_disposition": "retain_original_label",
+      "claude_disposition": "accepted_original"
+    },
+    {
+      "claim_id": 122,
+      "doc_id": 31460499,
+      "source_line": 419,
+      "initial_disposition": "retain_original_label",
+      "claude_disposition": "clipped_and_merged_abstract",
+      "comparison_note": "The merged opening is legible and ends later in explicit truncation. Its argument on resistance supports the retained direction."
+    },
+    {
+      "claim_id": 98,
+      "doc_id": 6540064,
+      "source_line": 435,
+      "initial_disposition": "retain_original_label",
+      "prior_rationale_review": true,
+      "claude_disposition": "rationale_alternatives",
+      "claude_index_sets": [
+        [
+          12
+        ],
+        [
+          16
+        ]
+      ],
+      "comparison_note": "The suggested alternatives address apo(a) clearance. Gold [9,10] and [14] address different outcomes."
+    },
+    {
+      "claim_id": 606,
+      "doc_id": 712078,
+      "source_line": 469,
+      "initial_disposition": "retain_original_label",
+      "claude_disposition": "typography",
+      "comparison_note": "The formatting issue and underspecified final compound are recorded. The abstract does not establish the conversion result."
+    },
+    {
+      "claim_id": 1394,
+      "doc_id": 2251426,
+      "source_line": 488,
+      "initial_disposition": "recommend_exclusion",
+      "claude_disposition": "accepted_original",
+      "comparison_note": "Prior reviewers differed. The abstract mentions stress-related transcript regulation without directly establishing the full homeostasis statement."
+    },
+    {
+      "claim_id": 1302,
+      "doc_id": 12631697,
+      "source_line": 503,
+      "initial_disposition": "retain_original_label",
+      "claude_disposition": "accepted_original"
+    },
+    {
+      "claim_id": 945,
+      "doc_id": 26112696,
+      "source_line": 521,
+      "initial_disposition": "recommend_exclusion",
+      "claude_disposition": "proposed_SUPPORT_and_fragmented_sentences",
+      "claude_index_sets": [
+        [
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          17
+        ]
+      ],
+      "comparison_note": "Adjustment supports independence of the group difference from the measured expenditure proxy. It does not establish the claim's broader null association."
+    },
+    {
+      "claim_id": 588,
+      "doc_id": 16999023,
+      "source_line": 551,
+      "initial_disposition": "retain_original_label",
+      "claude_disposition": "accepted_original"
+    }
+  ],
+  "decision_source": "Prior project discussion, 2026-12-10 21:03 and 21:11 UTC, retrieved as a conversation summary",
+  "claude_source": "Claude findings quoted and summarized in the prior project discussion, 2026-12-10 21:11 UTC"
+}

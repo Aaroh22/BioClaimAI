@@ -1,4 +1,5 @@
 # Step 1: Clean the SciFact data and check for repeated claims.
+
 # Skip three damaged papers and keep sentence numbers in the remaining papers.
 # Remove training claims that also appear in the dev or test set.
 # Delete the duplicate training claims and keep all their paper links and evidence.

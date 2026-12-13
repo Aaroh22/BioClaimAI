@@ -4,8 +4,8 @@ Run from the BioClaimAI root with Python 3.10+ and the standard library.
 The local raw SciFact files and completed Step 1 outputs are prerequisites.
 
 ```sh
-python3 scripts/step2.py
-python3 -m unittest discover -s tests -v
+python3 scripts/preprocessing/step2.py
+python3 -m unittest tests.preprocessing.test_step2 -v
 ```
 
 The script writes four files under `data/processed/scifact/step2/`, covered by

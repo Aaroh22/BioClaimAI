@@ -3,7 +3,7 @@ import json
 import unittest
 from collections import Counter
 
-from scripts import step2
+from scripts.preprocessing import step2
 
 
 def index(rows):

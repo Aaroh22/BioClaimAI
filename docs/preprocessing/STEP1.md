@@ -4,8 +4,8 @@ Run from the repository root with Python 3.10+ and the standard library.
 The integration tests check the generated files against the local SciFact release.
 
 ```sh
-python3 scripts/step1.py
-python3 -m unittest discover -s tests -v
+python3 scripts/preprocessing/step1.py
+python3 -m unittest tests.preprocessing.test_step1 -v
 ```
 
 The script reads the four JSONL files under `data/raw/scifact/`. It replaces

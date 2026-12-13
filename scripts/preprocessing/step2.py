@@ -15,7 +15,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 CANDIDATE = "NEI_CANDIDATE"
 OFFICIAL = {"SUPPORT", "CONTRADICT"}
 # Approval covers these specific audit exports. Changed proposals require fresh review.

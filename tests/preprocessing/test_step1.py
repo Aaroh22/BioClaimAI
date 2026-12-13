@@ -3,7 +3,7 @@ import hashlib
 import json
 import unittest
 
-from scripts import step1
+from scripts.preprocessing import step1
 
 
 def read(folder, name):

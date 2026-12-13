@@ -3,7 +3,7 @@
 # Skip three damaged papers and keep sentence numbers in the remaining papers.
 # Remove training claims that also appear in the dev or test set.
 # Delete the duplicate training claims and keep all their paper links and evidence.
-# Flag similar wording for review and group related training claims for later splitting.
+# Flag similar wording claims for review and group related training claims for later splitting.
 # Save cleaned copies and a summary in data/processed/scifact/step1/.
 
 import hashlib
@@ -11,7 +11,7 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
-DATA = Path(__file__).resolve().parents[1] / "data"
+DATA = Path(__file__).resolve().parents[2] / "data"
 EXCLUDED = {12207167, 36271512, 86217760}
 NEAR_THRESHOLD = 0.80
 SPLITS = ("train", "dev", "test")
